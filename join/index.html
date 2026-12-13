@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>دعوة إلى تحدٍّ — صلاتك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#F7F3EA; --surface:#FFFDF8; --line:#E6DFCF; --text:#1F3A2E; --muted:#5B6B61; --primary:#1F5C45; --gold:#8A6A22; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111A16; --surface:#18241F; --line:#2A3832; --text:#ECE7DA; --muted:#A9B5AD; --primary:#7FC6A4; --gold:#D9BC7C; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:'IBM Plex Sans Arabic', system-ui, sans-serif; }
+  main { max-width:460px; margin:0 auto; padding:48px 20px; }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:24px; }
+  h1 { font-size:28px; margin:0 0 8px; }
+  p { color:var(--muted); line-height:1.8; margin:8px 0; }
+  a.btn { display:block; text-align:center; text-decoration:none; padding:14px; border-radius:14px; font-weight:600; margin-top:14px; min-height:48px; }
+  a.primary { background:var(--primary); color:#fff; }
+  @media (prefers-color-scheme: dark) { a.primary { color:#0E2219; } }
+  a.secondary { border:1px solid var(--primary); color:var(--primary); }
+  code { direction:ltr; display:block; word-break:break-all; background:var(--bg); padding:10px; border-radius:10px; font-size:13px; margin-top:8px; user-select:all; }
+  .muted { font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>صلاتك</h1>
+    <p>وصلتك دعوة للانضمام إلى تحدٍّ ودّي للمحافظة على الصلاة مع أصدقائك.</p>
+    <a id="open" class="btn primary" href="#">افتح الدعوة في التطبيق</a>
+    <a class="btn secondary" href="https://github.com/flame0px/flame0px.github.io/releases/latest">ليس لديك التطبيق؟ حمّله</a>
+    <p class="muted">إن لم يُفتح التطبيق: انسخ الرابط التالي، ثم من التطبيق اختر «تحدياتي» ← «انضم برابط دعوة» والصقه.</p>
+    <code id="link"></code>
+    <p class="muted">التطبيق لا يجمع أي أموال ولا يدير رهانات. الانضمام يتطلب تأكيدك داخل التطبيق.</p>
+  </div>
+</main>
+<script>
+  // /join/<token> (GitHub Pages serves this file for /join/ and 404.html redirects deeper paths here).
+  (function () {
+    var fromHash = location.hash.replace(/^#/, '');
+    var m = location.pathname.match(/join\/([A-Za-z0-9_-]{20,})/);
+    var token = fromHash || (m ? m[1] : '');
+    if (!/^[A-Za-z0-9_-]{20,}$/.test(token)) { document.getElementById('open').style.display = 'none'; return; }
+    var app = 'salatak://join/' + token;
+    document.getElementById('open').href = app;
+    document.getElementById('link').textContent = location.origin + '/join/' + token;
+  })();
+</script>
+</body>
+</html>

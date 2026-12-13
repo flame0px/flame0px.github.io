@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.salatak.app",
+      "sha256_cert_fingerprints": ["71:E4:7D:C8:1A:94:5A:D5:2C:12:34:5E:6A:D9:7B:CF:C2:B5:87:D6:F6:86:81:41:FE:A2:73:9B:BC:2C:6A:B0"]
+    }
+  }
+]
