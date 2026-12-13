@@ -1,0 +1,24 @@
+{
+ "version": "1.0.0-beta.2",
+ "build": 60,
+ "min_build": 0,
+ "notes_ar": "الإصدار الجديد: لوجو التطبيق، وتحديث تلقائي من داخل التطبيق (أندرويد وويندوز وماك).",
+ "notes_en": "New: app logo, and in-app updates (Android, Windows, macOS).",
+ "assets": {
+  "android": {
+   "url": "https://github.com/flame0px/flame0px.github.io/releases/download/v1.0.0-beta.2/Salatak-android.apk",
+   "sha256": "02b5fd2b32864794f668f0266768585e3c6886d17265d8590eaf82355e343fce",
+   "size": 70259495
+  },
+  "windows": {
+   "url": "https://github.com/flame0px/flame0px.github.io/releases/download/v1.0.0-beta.2/Salatak-windows-setup.exe",
+   "sha256": "5bb8d3eafaae8ab7d8e9e0cb0fff44965334e3cbfa37b300bd4115c0487d2ce0",
+   "size": 14241685
+  },
+  "macos": {
+   "url": "https://github.com/flame0px/flame0px.github.io/releases/download/v1.0.0-beta.2/Salatak-macos.dmg",
+   "sha256": "278c7c3b93d025111b147977635fbbc38197d888b9490e0abc6a70e77506e50e",
+   "size": 28504330
+  }
+ }
+}
